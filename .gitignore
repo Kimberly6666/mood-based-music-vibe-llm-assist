@@ -1,0 +1,8 @@
+# Ignore secrets and environment
+.streamlit/
+secrets.toml
+venv/
+*.pyc
+__pycache__/
+chromadb_data/
+streamlit.log
